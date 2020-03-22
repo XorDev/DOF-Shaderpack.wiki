@@ -12,4 +12,5 @@ To use this shaderpack you first NEED Optifine. Then simply download the pack us
 
 ***
 
-Check out the settings for adjusting to meet your needs!
+Try changing the settings to meet your needs!
+Check out my other shaders over here: https://github.com/XorDev/Minecraft-Shaderpacks
